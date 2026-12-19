@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hiiiiiii ! I'm Pimathy 👋
 
-<!--
-**Pimathy/Pimathy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This is where I dump my game jam projects, and eventually experiments and random ideas that I somehow would probably convince myself are worth making
 
-Here are some ideas to get you started:
+### 🎮 A bit about me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- I mainly use **Godot** to make games cause screw unity and unreal engine
+- Most of what you'll find here comes from game jams
+- I'm artisticly challenged, but I wanna learn how to make 3D models (and games) since for now all I do is 2D stuff
+
+I believe that participating in game jams is all that matter and that it's already an amazing achievement, even if you don't make it till the end or the game isn't perfect it's okay. I mean look at my first game jam game ([here](https://github.com/Pimathy/doki-doki-boom)) the code was horrible and I've just finished restructuring it a bit so I can use the code in future projects if I need to lol
+
+### 🕹️ Latest game jam
+
+For my latest game jam, I decided I wanted to challenge myself a bit more and tried making a jam only with my [best friend :D](https://github.com/mina-mouse) with both of us being devs and none of us being pros at drawing or making musics lol ([Come check it here :p](https://github.com/Pimathy/cozy-winter-jam))
+
+### 🔧 Tools I use
+
+- Godot
+- GDScript
+- A questionable amount of trial and error (but hey you learn like that)
+
+### 📸 Screenshots of my projects :3
+
+<img width="1919" height="1079" alt="Doki-doki-boom" src="https://github.com/user-attachments/assets/6d456e63-82de-450a-a8a9-c1cb6645e01d" />
+<img width="1919" height="1079" alt="the-spring-festival" src="https://github.com/user-attachments/assets/139cec3e-ef3b-46b1-a034-f4574bc29518" />
+
+---
+
+Feel free to look around ! Hope you find something interesting here :)
