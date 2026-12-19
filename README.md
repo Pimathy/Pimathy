@@ -22,8 +22,8 @@ For my latest game jam, I decided I wanted to challenge myself a bit more and tr
 
 ### 📸 Screenshots of my projects :3
 
-<img width="1919" height="1079" alt="Doki-doki-boom" src="https://github.com/user-attachments/assets/6d456e63-82de-450a-a8a9-c1cb6645e01d" />
-<img width="1919" height="1079" alt="the-spring-festival" src="https://github.com/user-attachments/assets/139cec3e-ef3b-46b1-a034-f4574bc29518" />
+<img width="400" height="225" alt="Doki-doki-boom" src="https://github.com/user-attachments/assets/6d456e63-82de-450a-a8a9-c1cb6645e01d" />
+<img width="400" height="225" alt="the-spring-festival" src="https://github.com/user-attachments/assets/139cec3e-ef3b-46b1-a034-f4574bc29518" />
 
 ---
 
