@@ -14,7 +14,8 @@ I love to do game jams, and it's okay even if the code I do ends up horrible to 
 
 ### Latest game jam 🎮
 
-For my latest game jam, I decided I wanted to challenge myself a bit more and tried making a jam only with my [best friend :D](https://github.com/mina-mouse) with both of us being devs and none of us being pros at drawing or making musics lol ([Come check it here :p](https://github.com/Pimathy/cozy-winter-jam))
+For my latest game jam, I decided I wanted to challenge myself a bit more and tried making a jam only with my [best friend :D](https://github.com/mina-mouse) with both of us being devs and none of us being pros at drawing or making musics lol 
+([Come check the code here](https://github.com/Pimathy/dear-tree) and the [web version here :p](https://pim109.itch.io/dear-tree))
 
 ### Tools I use 🔧
 
